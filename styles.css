@@ -67,7 +67,9 @@ li { list-style: none }
 header li { margin: .25rem 0 }
 header li a { color: var(--invert-text) }
 header li a:hover { color: var(--invert-text) }
+header li span { color: var(--invert-text) }
 
+ul.contact { flex-shrink: 0; white-space: nowrap }
 ul.contact li {
     display: flex;
     align-items: center;
@@ -77,7 +79,7 @@ ul.contact li svg {
     width: 1rem;
     height: 1rem;
 }
-ul.contact li a { margin-left: .5rem }
+ul.contact li a, ul.contact li span { margin-left: .5rem }
 
 body > section { margin-left: 1rem }
 h2 {
